@@ -10,3 +10,10 @@ Files: RawdExplorer.jsx, rawd.css, rawd-data.json.
     export default function App() { return <RawdExplorer />; }
 
 Needs React 17+ and a full-height root (`html, body, #root { height: 100% }`, already in rawd.css). No other dependencies.
+
+## GitHub Pages
+
+The site is configured for the repository Pages URL:
+https://hamzahmesrah.github.io/Hafs-Turuq/
+
+Pushes to `main` build and deploy automatically through GitHub Actions. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
